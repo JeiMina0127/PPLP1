@@ -1,0 +1,22 @@
+El servidor recibe una petición POST en la ruta /registro con datos JSON.
+
+Extrae los campos "nombre" y "mensaje" desde req.body y responde con un objeto JSON que contiene:
+
+estado: "Datos recibidos"
+nombre: el nombre enviado por el cliente
+mensaje: el mensaje enviado por el cliente
+
+Por ejemplo, si se envía:
+
+{
+"nombre": "Maria",
+"mensaje": "Hola Comunidad"
+}
+
+El servidor responde:
+
+{
+"estado": "Datos recibidos",
+"nombre": "Maria",
+"mensaje": "Hola Comunidad"
+}
